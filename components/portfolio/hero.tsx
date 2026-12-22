@@ -7,10 +7,11 @@ export function Hero() {
         <ShieldCheck className="size-4" />
         서울여자대학교 지능정보보호학부 사이버보안전공 2학년
       </span>
-      <h1 className="mt-8 max-w-3xl text-balance text-4xl font-bold leading-tight tracking-tight md:text-6xl md:leading-tight">
-        맡은 바 최선을 다하며, 항상 노력하는 <span className="text-brand">윤채영</span>입니다.
+      <h1 className="mt-8 max-w-4xl break-keep text-3xl font-bold leading-snug tracking-tight sm:text-4xl md:text-5xl md:leading-snug">
+        맡은 바 최선을 다하며,
+        <br className="hidden sm:block" /> 항상 노력하는 <span className="text-brand">윤채영</span>입니다.
       </h1>
-      <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-ink-muted">
+      <p className="mt-6 max-w-2xl break-keep text-lg leading-relaxed text-ink-muted">
         보안 분석과 웹 개발 역량을 꾸준히 쌓아가고 있는 사이버보안전공 학생입니다.
       </p>
       <div className="mt-10 flex flex-wrap gap-3">
